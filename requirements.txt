@@ -1,0 +1,32 @@
+# Dependências completas do projeto ECAC (Notebook a.ipynb + Aplicação base_app)
+# Python >= 3.12 recomendado
+
+# Dados, estatística e Machine Learning
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.11.0
+scikit-learn>=1.8.0
+imbalanced-learn>=0.14.0
+joblib>=1.4.0
+rapidfuzz>=3.0.0
+
+# Visualização e ambiente de notebook
+matplotlib>=3.8.0
+seaborn>=0.13.0
+ipython>=8.0.0
+jupyter>=1.0.0
+
+# Extração de áudio, imagem e representações pré-treinadas (PANNs CNN14, SBERT, ResNet-50)
+torch>=2.1
+torchvision>=0.16
+torchlibrosa==0.1.0
+librosa>=0.10
+soundfile>=0.12
+soxr>=0.3
+pillow>=9.0
+sentence-transformers>=2.6
+huggingface_hub>=0.20
+tqdm>=4.60
+
+# Aplicação base (Deployment — Secção 16)
+streamlit>=1.49.0
